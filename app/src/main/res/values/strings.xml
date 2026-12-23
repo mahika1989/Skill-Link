@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Skill Link</string>
+    <string name="desc_requests">View My Requests</string>
+    <string name="desc_whatsapp">WhatsApp</string>
+    <string name="desc_email">Email</string>
+    <string name="desc_portal">Admin Portal</string>
+    <string name="desc_logout">Logout</string>
+</resources>

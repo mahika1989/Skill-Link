@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600573891152",
+    "project_id": "database-70b75",
+    "storage_bucket": "database-70b75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600573891152:android:2523b38fcae206fc683755",
+        "android_client_info": {
+          "package_name": "com.example.skilllink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzhUPqItd1wixmN57BR3lNFnfkbaL3cHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
