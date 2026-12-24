@@ -1,21 +1,18 @@
-Skill-Link – Home Services Android Application
-Project Overview
-Skill-Link is a native Android application developed using Kotlin and XML, designed to connect customers with local home service providers. The application aims to simplify the process of discovering and accessing everyday services such as plumbing, painting and home tuition.
-It provides a centralized platform where users can register, log in and explore home service options through a user-friendly mobile interface.
+Skill-Link
+Connecting People with Reliable Home Services
+Skill-Link is a native Android application developed using Kotlin and XML, designed to connect customers with local home service providers. It simplifies the process of discovering everyday services such as plumbing, painting and home tuition through a user-friendly mobile interface.
 
- Problem Statement
-Finding reliable local service providers can be challenging due to limited accessibility, difficulty in discovering available services and a lack of organized service information.
-Skill-Link aims to address these challenges by providing a digital platform that simplifies service discovery and improves accessibility between customers and local service providers.
+Problem Statement
+Finding reliable local service providers can be challenging due to limited accessibility and difficulty in discovering available services. Skill-Link aims to simplify service discovery by providing a centralized platform for accessing local home services.
 
 Project Objectives
-Develop an Android-based platform for accessing local home services.
-Simplify the process of discovering different service categories.
-Provide a user-friendly registration and login experience.
-Improve accessibility to local service providers.
-Create a convenient interface for exploring household service options.
+Develop an Android-based home services platform.
+Simplify service discovery and selection.
+Provide an easy registration and login experience.
+Improve access to local service information.
+Create a simple and convenient user interface.
 
  Features
-
 -  User Registration and Login
 -  Multiple Home Service Categories
 -  Location Permission Support
