@@ -16,16 +16,21 @@ Technologies Used
 - Kotlin
 - Android Studio
 
-├── screenshots
+screenshots
 
-│   ├── login
-<img width="2880" height="1716" alt="Screenshot 2026-12-23 211949" src="https://github.com/user-attachments/assets/2eada8fc-d0c8-49ac-a1fb-2c085a9857e9" />
+── login
 
-│   ├──create/register account
-<img width="2876" height="1712" alt="Screenshot 2026-12-23 212050" src="https://github.com/user-attachments/assets/9247e5a2-1a1d-493e-b421-0949f0bedae8" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-24 at 7 49 13 PM (1)" src="https://github.com/user-attachments/assets/5ef8a38b-0f31-43ab-b907-a5330b857ffc" />
 
-│   ├──home
-<img width="2836" height="1676" alt="Screenshot 2026-12-23 212734" src="https://github.com/user-attachments/assets/299affc5-a1c7-47a4-bf35-806b20e8a0e8" />
+── create/register account
 
-|   └──service provided
-<img width="2830" height="1678" alt="Screenshot 2026-12-23 212812" src="https://github.com/user-attachments/assets/bcc505d9-7398-46a2-9c9d-914be02c332b" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-24 at 7 49 13 PM" src="https://github.com/user-attachments/assets/638d987c-48cb-4982-abdd-5dc4c1120dad" />
+
+── home
+
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-24 at 7 49 14 PM (1)" src="https://github.com/user-attachments/assets/c926f0be-be09-4048-95e5-d2af715a1b22" />
+
+── service provided
+
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-24 at 7 49 14 PM" src="https://github.com/user-attachments/assets/a0071a02-7db2-4a7c-ae4e-b5a5b6829775" />
+
