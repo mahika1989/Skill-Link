@@ -1,20 +1,37 @@
-Skill Link – Home Services Platform
-Skill Link is a platform that connects customers with verified local service providers for services like plumbing, painting, and home tuition.
+🏠 Skill-Link
+Connecting People with Reliable Home Services
 
-Features
-- Easy service booking
-- Verified service providers
-- Multiple service categories
-- Fare information
-- Customer reviews and ratings
+Skill-Link is an Android-based home services application developed using Kotlin and XML. It aims to simplify the process of finding local service providers for everyday needs such as plumbing, painting and home tuition.
 
-Technologies Used
-- HTML
-- CSS
-- JavaScript
-- Firebase
-- Kotlin
-- Android Studio
+ Features
+
+-  User Registration and Login
+-  Multiple Home Service Categories
+-  Location Permission Support
+-  Access to Local Service Information
+-  Simple and User-Friendly Interface
+
+ Tech Stack
+
+- Language: Kotlin
+- UI Design: XML
+- IDE: Android Studio
+- Platform: Android
+
+ Getting Started
+1. Clone this repository.
+2. Open the project in Android Studio.
+3. Allow Gradle to sync.
+4. Run the application using an Android emulator or physical device.
+
+Project Details
+
+Project: Skill-Link  
+Type: Android Application  
+Domain: Home Services  
+Repository:[GitHub](https://github.com/mahika1989/Skill-Link)
+
+Making everyday home services easier to discover and access.
 
 screenshots
 
