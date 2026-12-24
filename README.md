@@ -1,2 +1,1 @@
-Skill Link is a feature-rich hybrid Android application designed to bridge local service providers with customers. It seamlessly combines native Android UI components and Firebase backend security with a dynamic web portal. Whether a user is booking an electrician, registering as an administrator with secret code verification, or communicating instantly via WhatsApp intents, Skill Link delivers a robust and responsive mobile experience.
-A Android service booking application built with Kotlin, Firebase Authentication, Realtime Database, and WebView, featuring role-based access control and direct WhatsApp booking intents.
+
